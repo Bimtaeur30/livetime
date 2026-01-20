@@ -1,4 +1,5 @@
 using DG.Tweening;
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,15 +11,15 @@ public class NameConfirm : MonoBehaviour
     [SerializeField] private ParticleSystem confirmParticle;
     [SerializeField] private Button button;
 
+    private StartScene startScene;
     private NameField nameField;
     private bool isLabelShow = false;
 
     private Sequence btnShakeSeq;
     private Sequence labelMoveSeq;
-
-
     private void Awake()
     {
+        startScene = GetComponent<StartScene>();
         nameField = GetComponent<NameField>();
         nameField.OnValidationChanged += TryLabelMove;
 
@@ -55,7 +56,10 @@ public class NameConfirm : MonoBehaviour
 
         button.GetComponent<RectTransform>().DOAnchorPosY(labPosYDown, 1.5f).SetEase(Ease.InOutBack).OnComplete(() =>
         {
-            LoadingScreenManager.Instance.LoadingStart(3f);
+            Action action = () => startScene.EndStartScene();
+            LoadingScreenManager.Instance.LoadingStart(3f, action);
         });
     }
+
+
 }
