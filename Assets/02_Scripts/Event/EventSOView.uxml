@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <ui:TextField label="EventName" placeholder-text="filler text" name="EventNameField" />
+    <ui:DropdownField label="ClassName&#10;" name="ClassDropdownField" binding-path="className" />
+    <uie:ObjectField label="Event param" name="AnimParamField" type="AnimParamSO, Assembly-CSharp" />
+</ui:UXML>
