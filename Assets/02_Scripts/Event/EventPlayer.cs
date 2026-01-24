@@ -1,10 +1,15 @@
 using UnityEngine;
 
-public class EventPlayer : MonoBehaviour
+public class EventPlayer : MonoBehaviour, ICoroutineRunner
 {
     [SerializeField] private EventContext context;
 
     private GameEvent currentEvent;
+
+    private void Awake()
+    {
+        context.CoroutineRunner = this;
+    }
 
     public void Play(GameEventSO eventSO)
     {
