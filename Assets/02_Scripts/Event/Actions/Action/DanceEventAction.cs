@@ -18,7 +18,6 @@ public class DanceEventAction : IEventAction
     {
         context.Animator.Play(danceHash);//aaa
         energyCoroutine = context.CoroutineRunner.StartCoroutine(ConsumeEnergy());
-        Debug.Log("play");
     }
     public void Stop(EventContext context)
     {
@@ -28,8 +27,6 @@ public class DanceEventAction : IEventAction
             context.CoroutineRunner.StopCoroutine(energyCoroutine);
             energyCoroutine = null;
         }
-
-        Debug.Log("stop");
     }
 
     IEnumerator ConsumeEnergy()
@@ -38,8 +35,6 @@ public class DanceEventAction : IEventAction
         {
             EnergyManager.Instance.ConsumeEnergy(5);
             yield return new WaitForSeconds(1f);
-
-            Debug.Log("Energy Consumed");
         }
     }
 }

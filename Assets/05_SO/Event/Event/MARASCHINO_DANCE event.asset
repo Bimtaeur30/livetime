@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78a07952f4fc4834e80ad35d61eb88ad, type: 3}
   m_Name: MARASCHINO_DANCE event
   m_EditorClassIdentifier: 
-  actions:
+  EventName: "\uBE59\uBE59\uB3CC\uC544"
+  <actions>k__BackingField:
   - {fileID: 11400000, guid: 8aba78336ce1dfd46899f47aa10f9008, type: 2}
   - {fileID: 11400000, guid: ba3d2be975f4cff41b3851c3904ccda1, type: 2}

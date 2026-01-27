@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9d4f38b7db91cb448c3beae9da662ff, type: 3}
-  m_Name: DEATH dance
+  m_Script: {fileID: 11500000, guid: 971bd2d704a827e4e8168b48421b77f0, type: 3}
+  m_Name: LEFTRIGHT_DANCE music
   m_EditorClassIdentifier: 
-  paramSO: {fileID: 11400000, guid: 65c72d5102ffae04cb274ca0e68c252d, type: 2}
+  audioClip: {fileID: 8300000, guid: 54098d7eb6a65a14b9e6d03fea66d817, type: 3}

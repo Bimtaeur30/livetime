@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 971bd2d704a827e4e8168b48421b77f0, type: 3}
+  m_Name: CHICKEN_DANCE music
+  m_EditorClassIdentifier: 
+  audioClip: {fileID: 8300000, guid: 6e18d16a944d4914cb9068bfe85b5af7, type: 3}

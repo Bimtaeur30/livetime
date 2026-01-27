@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78a07952f4fc4834e80ad35d61eb88ad, type: 3}
   m_Name: SWING_DANCE event
   m_EditorClassIdentifier: 
-  actions:
+  EventName: "\uC640\uB9AC\uAC00\uB9AC"
+  <actions>k__BackingField:
   - {fileID: 11400000, guid: 2c9077f523c80f644abcdde1c239f497, type: 2}
   - {fileID: 11400000, guid: ff72f09f25bfc7148b3204b8e272c37e, type: 2}

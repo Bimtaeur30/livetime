@@ -6,6 +6,7 @@ public class EventContext
 {
     public Animator Animator;
     public Transform EffectRoot;
-    public AudioSource AudioSource;
+    public AudioSource AudioMusicSource;
+    public AudioSource AudioSfxSource;
     public ICoroutineRunner CoroutineRunner;
 }

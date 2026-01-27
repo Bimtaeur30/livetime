@@ -4,10 +4,13 @@ using UnityEngine.UI;
 public class EnergyUI : MonoBehaviour
 {
     [SerializeField] Image barFill;
+    [SerializeField] float lerpSpeed = 5f;
+
+    private float targetFill;
     private float maxValue;
     private void Awake()
     {
-        EnergyManager.Instance.OnEnergyChanged += AdjustBarFillValue;
+        EnergyManager.Instance.OnEnergyChanged += OnEnergyChanged;
         EnergyManager.Instance.InitEnergyValue += Init;
     }
     private void Init(int value)
@@ -15,9 +18,14 @@ public class EnergyUI : MonoBehaviour
         maxValue = value;
         barFill.fillAmount = 1f;
     }
-    private void AdjustBarFillValue(int value)
+    private void OnEnergyChanged(int value)
     {
-        barFill.fillAmount = (float)value / maxValue;
+        targetFill = (float)value / maxValue;
         Debug.Log("Energy UI Updated: " + barFill.fillAmount);
+    }
+
+    private void Update()
+    {
+        barFill.fillAmount = Mathf.Lerp(barFill.fillAmount, targetFill, Time.deltaTime * lerpSpeed);
     }
 }

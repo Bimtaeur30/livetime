@@ -1,10 +1,12 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 [CreateAssetMenu(menuName = "Event/Game Event")]
 public class GameEventSO : ScriptableObject
 {
-    public List<EventActionSO> actions;
+    [field:SerializeField] public string EventName;
+    [field:SerializeField] public List<EventActionSO> actions { get; private set; }
 
     public GameEvent CreateEvent()
     {

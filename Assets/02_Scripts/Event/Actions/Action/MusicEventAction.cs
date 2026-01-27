@@ -10,12 +10,12 @@ public class MusicEventAction : IEventAction
 
     public void Play(EventContext context)
     {
-        context.AudioSource.clip = clip;
-        context.AudioSource.Play();
+        context.AudioMusicSource.clip = clip;
+        context.AudioMusicSource.Play();
     }
 
     public void Stop(EventContext context)
     {
-        context.AudioSource.Stop();
+        context.AudioMusicSource.Stop();
     }
 }

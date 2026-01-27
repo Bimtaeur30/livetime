@@ -4,11 +4,11 @@ using UnityEngine.InputSystem;
 public class TestPlayer : MonoBehaviour
 {
     [SerializeField] GameEventSO[] eventSO;
-    private EventPlayer player;
+    private EventPlayerManager player;
 
     private void Awake()
     {
-        player = GetComponent<EventPlayer>();
+        player = GetComponent<EventPlayerManager>();
     }
     // Update is called once per frame
     void Update()

@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cadffeaa6da1ba245986cceb11f75b13, type: 3}
+  m_Name: IDLE nondance
+  m_EditorClassIdentifier: 
+  paramSO: {fileID: 11400000, guid: edc82923a3c39f843b31e3003358f881, type: 2}
